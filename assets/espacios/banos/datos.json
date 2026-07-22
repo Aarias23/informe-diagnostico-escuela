@@ -1,0 +1,56 @@
+{
+  "curso": "Baños escolares",
+  "ciclo": "Áreas comunes",
+  "ubicacion": "Interior",
+  "descripcion": "Los baños presentan varias áreas con deterioro que requieren intervención para garantizar higiene y seguridad.",
+  "necesidades": [
+    "Restablecimiento del suministro de agua en lavamanos del baño de varones (2º piso)",
+    "Reparación o sustitución de mecanismos de descarga y palancas de inodoros",
+    "Reubicación de materiales de limpieza en cubículos sanitarios de varones (2º piso)",
+    "Reposición de piezas de cerámica faltantes en cubículos sanitarios de varones",
+    "Reubicación de materiales de limpieza en cubículos sanitarios de hembras (2º piso)",
+    "Reubicación de productos y utensilios de limpieza en cubículos sanitarios de hembras (3º piso)",
+    "Reparación de válvula de suministro de agua en baño de hembras (3º piso)",
+    "Evaluación e instalación de urinarios en baño de varones (3º piso)"
+  ],
+  "prioridad": "Alta",
+  "fechaEvaluacion": "Julio 2026",
+  "imagenes": [
+    {
+      "src": "imagen_01.jpg",
+      "descripcion": "Los lavamanos del baño de varones, ubicados en el segundo piso del primer edificio, no tienen suministro de agua."
+    },
+    {
+      "src": "imagen_02.jpg",
+      "descripcion": "Varios inodoros presentan deficiencias en su funcionamiento. Algunos no cuentan con la palanca de descarga, mientras que en otros el mecanismo del tanque se encuentra averiado."
+    },
+    {
+      "src": "imagen_03.jpg",
+      "descripcion": "El tercer cubículo sanitario del baño de varones, ubicado en el segundo piso, está siendo utilizado como área de almacenamiento para materiales de limpieza."
+    },
+    {
+      "src": "imagen_04.jpg",
+      "descripcion": "Se identificó la ausencia de una pieza de cerámica en uno de los cubículos sanitarios del baño de varones, ubicado en el segundo piso."
+    },
+    {
+      "src": "imagen_05.jpg",
+      "descripcion": "Un cubículo sanitario del baño de hembras, ubicado en el segundo piso, está siendo utilizado como área de almacenamiento para materiales de limpieza."
+    },
+    {
+      "src": "imagen_06.jpg",
+      "descripcion": "Un cubículo sanitario del baño de hembras, ubicado en el tercer piso, está siendo utilizado como área de almacenamiento para productos y utensilios de limpieza."
+    },
+    {
+      "src": "imagen_07.jpg",
+      "descripcion": "Una válvula de suministro de agua del baño de hembras, ubicado en el tercer piso, presenta fallas en su cierre, ocasionando fugas."
+    },
+    {
+      "src": "imagen_08.jpg",
+      "descripcion": "El baño de varones, ubicado en el tercer piso, no cuenta actualmente con urinarios instalados."
+    },
+    {
+      "src": "imagen_09.jpg",
+      "descripcion": "El baño de damas ubicado en el segundo nivel del edificio 2 presenta una acumulación significativa de agua en el área del piso. Al parecer, la causa proviene de una filtración originada en uno de los cubículos sanitarios, por lo que se requiere una inspección para identificar y corregir la fuente del problema."
+    }
+  ]
+}

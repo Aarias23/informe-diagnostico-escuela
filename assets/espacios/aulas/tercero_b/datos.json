@@ -1,0 +1,10 @@
+{
+  "curso": "3ro B",
+  "ciclo": "Primaria",
+  "ubicacion": "Tercer nivel, bloque B",
+  "descripcion": "El aula presenta una pared lateral derecha con desgaste de pintura. Aunque la reparación no es urgente, se recomienda realizar un retoque para mejorar la estética y mantener la presentación adecuada del espacio.",
+  "necesidades": ["Retoque de pintura en pared lateral derecha"],
+  "prioridad": "Baja",
+  "fechaEvaluacion": "Julio 2026",
+  "imagenes": ["imagen_01.jpg"]
+}

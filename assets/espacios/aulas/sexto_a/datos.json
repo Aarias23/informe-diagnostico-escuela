@@ -1,0 +1,13 @@
+{
+  "curso": "6to A",
+  "ciclo": "Primaria",
+  "ubicacion": "Segundo piso",
+  "descripcion": "Las paredes del aula muestran desgaste en la pintura de la franja verde inferior, con zonas descascaradas y parches visibles que afectan la estética del espacio. El roce constante de las butacas ha acentuado el deterioro, generando un aspecto descuidado. Aunque la estructura se mantiene funcional, el estado de la pintura requiere un retoque completo para recuperar la uniformidad y mejorar el ambiente de aprendizaje.",
+  "necesidades": [
+    "Retoque completo de pintura en paredes",
+    "Mantenimiento preventivo para evitar futuros descascarados"
+  ],
+  "prioridad": "Alta",
+  "fechaEvaluacion": "Julio 2026",
+  "imagenes": ["imagen_01.jpg", "imagen_02.jpg"]
+}

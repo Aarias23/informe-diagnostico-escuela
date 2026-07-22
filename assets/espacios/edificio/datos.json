@@ -1,0 +1,32 @@
+{
+  "curso": "Edificio principal",
+  "ciclo": "Áreas comunes",
+  "ubicacion": "Interior",
+  "descripcion": "El edificio principal presenta varias áreas que requieren intervención para mantener la funcionalidad y estética institucional.",
+  "necesidades": [
+    "Pintura en la fachada frontal del Edificio 2",
+    "Pintura en las columnas frontales del Edificio 1",
+    "Pintura adicional en la parte frontal del Edificio 2",
+    "Aplicación de pintura en pasamanos y barandillas de las escaleras"
+  ],
+  "prioridad": "Media",
+  "fechaEvaluacion": "Julio 2026",
+  "imagenes": [
+    {
+      "src": "imagen_01.jpg",
+      "descripcion": "Se identificaron áreas en la fachada frontal del Edificio 2 que requieren trabajos de pintura"
+    },
+    {
+      "src": "imagen_02.jpg",
+      "descripcion": "Las columnas frontales del Edificio 1 requieren trabajos de pintura para mejorar su apariencia y contribuir a la conservación de la infraestructura."
+    },
+    {
+      "src": "imagen_03.jpg",
+      "descripcion": "La parte frontal del Edificio 2 requiere trabajos de pintura para mejorar su apariencia y mantener las condiciones adecuadas de conservación de la infraestructura."
+    },
+    {
+      "src": "imagen_04.jpg",
+      "descripcion": "Se identificó la necesidad de aplicar pintura a los pasamanos o barandillas de las escaleras, con el objetivo de mejorar su estado de conservación y apariencia."
+    }
+  ]
+}

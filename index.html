@@ -1,0 +1,91 @@
+```html
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Informe Diagnóstico de Infraestructura Escolar</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+      <div class="container-fluid">
+        <a class="navbar-brand d-flex align-items-center" href="#">
+          <img src="assets/logo.png" alt="Logo" height="40" class="me-2" />
+          <span>Centro Educativo Salesiano Santo Domingo Savio</span>
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#inicio">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#espacios">Espacios Evaluados</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#resumen">Resumen General</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="javascript:window.print()"
+                >Imprimir Informe</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Portada -->
+    <section id="inicio" class="caratula text-center p-5">
+      <img src="assets/logo.png" alt="Logo" class="logo-caratula mb-4" />
+      <h1 class="titulo-caratula">
+        Informe Diagnóstico de Condiciones de Infraestructura Escolar
+      </h1>
+      <p class="lead">Centro Educativo Salesiano Santo Domingo Savio</p>
+      <p>RNC: 4-30-00151-1</p>
+      <div class="bloque-inferior mt-4">
+        <p><strong>Fecha:</strong> Julio 2026</p>
+        <p><strong>Director Responsable:</strong> Alexis Antonio Arias</p>
+      </div>
+    </section>
+
+    <!-- Espacios Evaluados -->
+    <section id="espacios" class="container my-5">
+      <h2 class="mb-4">Espacios Evaluados</h2>
+      <div id="cards-container" class="row g-4">
+        <!-- Tarjetas generadas dinámicamente -->
+      </div>
+    </section>
+
+    <!-- Resumen General -->
+    <section id="resumen" class="container my-5">
+      <h2>Resumen General</h2>
+      <p id="resumen-text">
+        El diagnóstico refleja las principales necesidades de reparación y
+        mantenimiento...
+      </p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <img src="assets/logo.png" alt="Logo" height="40" /><br />
+      Centro Educativo Salesiano Santo Domingo Savio – RNC: 4-30-00151-1
+    </footer>
+
+    <script src="js/app.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

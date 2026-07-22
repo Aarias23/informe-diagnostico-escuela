@@ -1,0 +1,18 @@
+{
+  "curso": "5to B",
+  "ciclo": "Primaria",
+  "ubicacion": "Segundo piso",
+  "descripcion": "Las paredes presentan un desgaste severo en la pintura de la franja verde inferior, con amplias zonas descascaradas y parches visibles. El roce constante de las butacas ha acentuado el deterioro, generando un aspecto descuidado que afecta de manera significativa la estética del aula. Se recomienda una intervención prioritaria de mantenimiento con retoque completo de la superficie para recuperar la uniformidad y mejorar el ambiente de aprendizaje.",
+  "necesidades": [
+    "Retoque completo de pintura en paredes",
+    "Mantenimiento preventivo para evitar futuros descascarados"
+  ],
+  "prioridad": "Alta",
+  "fechaEvaluacion": "Julio 2026",
+  "imagenes": [
+    "imagen_01.jpg",
+    "imagen_02.jpg",
+    "imagen_03.jpg",
+    "imagen_04.jpg"
+  ]
+}

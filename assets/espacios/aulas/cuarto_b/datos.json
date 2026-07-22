@@ -1,0 +1,13 @@
+{
+  "curso": "4to B",
+  "ciclo": "Primaria",
+  "ubicacion": "Tercer piso, bloque B",
+  "descripcion": "Las paredes presentan desgaste leve en la pintura, especialmente en las zonas de contacto con las butacas y en la parte inferior verde, donde se observan áreas descascaradas. Aunque el deterioro no es severo, afecta la estética general del espacio y se recomienda realizar un retoque de pintura para mantener un ambiente cuidado y agradable.",
+  "necesidades": [
+    "Retoque de pintura en paredes con desgaste",
+    "Mantenimiento básico de mobiliario"
+  ],
+  "prioridad": "Baja",
+  "fechaEvaluacion": "Julio 2026",
+  "imagenes": ["imagen_01.jpg", "imagen_02.jpg", "imagen_03.jpg"]
+}

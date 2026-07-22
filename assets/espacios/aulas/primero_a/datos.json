@@ -1,0 +1,13 @@
+{
+  "curso": "1ro A",
+  "ciclo": "Primer ciclo",
+  "ubicacion": "Primer nivel, bloque A",
+  "descripcion": "El aula presenta paredes con áreas puntuales que requieren repintado debido a desprendimientos y decoloración visibles. Asimismo, se identificó un fallo eléctrico que mantiene el espacio sin suministro de energía.",
+  "necesidades": [
+    "Pintura localizada en las paredes con desperfectos",
+    "Reparación integral del sistema eléctrico"
+  ],
+  "prioridad": "Alta",
+  "fechaEvaluacion": "Julio 2026",
+  "imagenes": ["imagen_01.jpg", "imagen_02.jpg"]
+}

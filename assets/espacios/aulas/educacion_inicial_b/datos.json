@@ -1,0 +1,14 @@
+{
+  "curso": "Educación Inicial B",
+  "ciclo": "Inicial",
+  "ubicacion": "Área de educación inicial, bloque B",
+  "descripcion": "El aula requiere una mejor organización del material didáctico, ya que se observa acumulación de recursos posiblemente en desuso. Se recomienda una adecuación del espacio y una distribución más eficiente para favorecer el aprendizaje y la comodidad de los estudiantes.",
+  "necesidades": [
+    "Clasificación y depuración de material acumulado",
+    "Redistribución del mobiliario para optimizar el espacio",
+    "Adecuación general para mejorar la organización"
+  ],
+  "prioridad": "Moderado",
+  "fechaEvaluacion": "Julio 2026",
+  "imagenes": ["imagen_01.jpg", "imagen_02.jpg"]
+}

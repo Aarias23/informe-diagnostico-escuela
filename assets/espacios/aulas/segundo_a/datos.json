@@ -1,0 +1,13 @@
+{
+  "curso": "2do A",
+  "ciclo": "Primer ciclo primaria",
+  "ubicacion": "Segundo nivel, bloque A",
+  "descripcion": "El aula presenta algunas paredes con faltas mínimas de pintura que requieren retoques localizados. No se han identificado problemas eléctricos ni estructurales, por lo que la atención no es urgente. La intervención se limita a mejorar la estética general del espacio.",
+  "necesidades": [
+    "Retoque de pintura en paredes con faltas menores",
+    "Mantenimiento preventivo para conservar la estética del aula"
+  ],
+  "prioridad": "Baja",
+  "fechaEvaluacion": "Julio 2026",
+  "imagenes": ["imagen_01.jpg", "imagen_02.jpg", "imagen_03.jpg"]
+}

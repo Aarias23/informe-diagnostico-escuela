@@ -1,0 +1,51 @@
+{
+  "curso": "Patio escolar",
+  "ciclo": "Áreas comunes",
+  "ubicacion": "Exterior",
+  "descripcion": "El patio presenta varias áreas con deterioro que requieren intervención urgente para mantener la seguridad y la estética del espacio.",
+  "necesidades": [
+    "Retoque de pintura en bancas de concreto",
+    "Mantenimiento preventivo de tapa metálica de cafetería (lijado, anticorrosivo y pintura)",
+    "Resane y repintado de muros perimetrales frontales",
+    "Repintado de la puerta principal",
+    "Mantenimiento de pintura en la plaza cívica",
+    "Mantenimiento de pintura en el escudo de la plaza cívica",
+    "Reparación mediante soldadura de la verja entre grada y cafetería"
+  ],
+  "prioridad": "Alta",
+  "fechaEvaluacion": "Julio 2026",
+  "imagenes": [
+    {
+      "src": "imagen_01.jpg",
+      "descripcion": "Bancos de concreto requieren pintura."
+    },
+    {
+      "src": "imagen_02.jpg",
+      "descripcion": "Bancos de concreto requieren pintura."
+    },
+    {
+      "src": "imagen_03.jpg",
+      "descripcion": "Tapa metálica de cafetería con corrosión; requiere lijado y repintado."
+    },
+    {
+      "src": "imagen_05.jpg",
+      "descripcion": "Los muros perimetrales presenta deterioro de la pintura y desprendimiento del revestimiento; se recomienda resane y repintado.o"
+    },
+    {
+      "src": "imagen_07.jpg",
+      "descripcion": "Se observa deterioro de la pintura en la puerta principal; se recomienda su repintado."
+    },
+    {
+      "src": "imagen_08.jpg",
+      "descripcion": " La plaza cívica requiere mantenimiento de pintura debido al desgaste del acabado en su superficie."
+    },
+    {
+      "src": "imagen_09.jpg",
+      "descripcion": " El escudo de la plaza cívica requiere mantenimiento de pintura debido al desgaste del acabado en su superficie."
+    },
+    {
+      "src": "imagen_10.jpg",
+      "descripcion": "La verja entre la grada y la cafetería presenta desprendimiento en sus uniones y requiere reparación mediante soldadura."
+    }
+  ]
+}

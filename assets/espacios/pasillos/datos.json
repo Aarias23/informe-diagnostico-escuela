@@ -1,0 +1,33 @@
+{
+  "curso": "Pasillos",
+  "ciclo": "Áreas comunes",
+  "ubicacion": "Ambos edificios",
+  "descripcion": "Los pasillos de ambos edificios presentan un deterioro severo en la pintura de las paredes, especialmente en la franja verde inferior, con amplias zonas descascaradas y parches visibles. El desgaste acumulado transmite una sensación de abandono y afecta la estética general de las áreas comunes. Debido a que son espacios de tránsito constante, el estado actual impacta directamente en la percepción institucional y requiere una intervención urgente de mantenimiento con retoque completo de pintura.",
+  "necesidades": [
+    "Retoque completo de pintura en paredes de pasillos",
+    "Mantenimiento preventivo para evitar futuros descascarados"
+  ],
+  "prioridad": "Urgente",
+  "fechaEvaluacion": "Julio 2026",
+  "imagenes": [
+    "imagen_01.jpg",
+    "imagen_02.jpg",
+    "imagen_03.jpg",
+    "imagen_04.jpg",
+    "imagen_05.jpg",
+    "imagen_06.jpg",
+    "imagen_07.jpg",
+    "imagen_08.jpg",
+    "imagen_09.jpg",
+    "imagen_10.jpg",
+    "imagen_11.jpg",
+    "imagen_12.jpg",
+    "imagen_13.jpg",
+    "imagen_14.jpg",
+    "imagen_15.jpg",
+    "imagen_16.jpg",
+    "imagen_17.jpg",
+    "imagen_18.jpg",
+    "imagen_19.jpg"
+  ]
+}

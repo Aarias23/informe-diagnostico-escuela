@@ -1,0 +1,13 @@
+{
+  "curso": "Primero B",
+  "ciclo": "1er Ciclo",
+  "ubicacion": "Bloque B, primer nivel",
+  "descripcion": "El aula requiere trabajos de pintura específicamente en el área de las butacas, sin necesidad de intervenir de manera extensa las paredes. Además, se ha identificado un problema eléctrico que necesita atención inmediata.",
+  "necesidades": [
+    "Corrección de faltas menores en paredes",
+    "Revisión y reparación eléctrica urgente"
+  ],
+  "prioridad": "Moderado",
+  "fechaEvaluacion": "julio 2026",
+  "imagenes": ["imagen_01.jpg", "imagen_02.jpg"]
+}

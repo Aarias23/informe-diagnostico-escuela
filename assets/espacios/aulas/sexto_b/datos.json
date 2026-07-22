@@ -1,0 +1,21 @@
+{
+  "curso": "6to B",
+  "ciclo": "Primaria",
+  "ubicacion": "Segundo piso, primer edificio",
+  "descripcion": "Las paredes muestran desgaste leve en la pintura, con zonas descascaradas en la parte inferior verde y áreas de roce por las butacas. Además, se observa una bisagra de la puerta con signos de daño y oxidación, lo que compromete la durabilidad y el correcto cierre de la puerta. Aunque el deterioro no es severo, tanto la pintura como la bisagra requieren atención para mantener la estética y la funcionalidad del aula.",
+  "necesidades": [
+    "Retoque de pintura en paredes con desgaste",
+    "Reparación o reemplazo de bisagra de la puerta",
+    "Mantenimiento básico de mobiliario"
+  ],
+  "prioridad": "Moderado",
+  "fechaEvaluacion": "Julio 2026",
+  "imagenes": [
+    "imagen_01.jpg",
+    "imagen_02.jpg",
+    "imagen_03.jpg",
+    "imagen_04.jpg",
+    "imagen_05.jpg",
+    "imagen_06.jpg"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "curso": "4to A",
+  "ciclo": "Primaria",
+  "ubicacion": "Tercer piso, bloque A",
+  "descripcion": "El aula presenta desgaste leve en algunas paredes debido al roce constante con las butacas. Aunque el deterioro no es severo, se recomienda realizar un retoque de pintura para mejorar la estética y mantener un ambiente cuidado y agradable para los estudiantes.",
+  "necesidades": ["Retoque de pintura en paredes con desgaste por las butacas"],
+  "prioridad": "Baja",
+  "fechaEvaluacion": "Julio 2026",
+  "imagenes": ["imagen_01.jpg", "imagen_02.jpg"]
+}

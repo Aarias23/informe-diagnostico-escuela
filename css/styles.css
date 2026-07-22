@@ -1,0 +1,218 @@
+/* ======================================================
+   INFRAESTRUCTURA-INFORME
+   Estilos institucionales, responsivos y de impresión
+   ====================================================== */
+
+:root {
+  --color-primario: #002147; /* Azul institucional */
+  --color-secundario: #0055a5; /* Azul medio */
+  --color-acento: #f8b400; /* Amarillo acento */
+  --color-fondo: #f8f9fa; /* Gris claro */
+  --color-texto: #333333; /* Texto principal */
+}
+
+/* Base */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+}
+
+/* Encabezados */
+h1,
+h2,
+h3,
+h4,
+h5 {
+  color: var(--color-primario);
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+/* Navbar */
+.navbar {
+  background: linear-gradient(
+    90deg,
+    var(--color-primario),
+    var(--color-secundario)
+  ) !important;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-brand span {
+  font-weight: 600;
+  color: white;
+}
+
+.nav-link {
+  color: #ffffff !important;
+  font-weight: 500;
+}
+
+.nav-link:hover {
+  color: var(--color-acento) !important;
+}
+
+/* Portada estilo carátula */
+.caratula {
+  background: white;
+  border: 2px solid var(--color-primario);
+  border-radius: 12px;
+  padding: 60px 20px;
+  margin: 30px auto;
+  max-width: 900px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.logo-caratula {
+  height: 120px;
+}
+
+.titulo-caratula {
+  font-size: 2.2rem;
+  color: var(--color-primario);
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.caratula .lead {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--color-secundario);
+}
+
+.bloque-inferior {
+  border-top: 1px solid #ccc;
+  padding-top: 15px;
+  margin-top: 20px;
+  font-size: 1rem;
+  color: var(--color-texto);
+}
+
+/* Tarjetas */
+.card {
+  border: 1px solid #e0e0e0;
+  transition:
+    transform 0.2s ease-in-out,
+    box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.card-title {
+  color: var(--color-primario);
+  font-weight: bold;
+}
+
+/* Botones */
+.btn-primary {
+  background-color: var(--color-secundario);
+  border-color: var(--color-secundario);
+}
+
+.btn-primary:hover {
+  background-color: var(--color-primario);
+  border-color: var(--color-primario);
+}
+
+/* Modal */
+.modal-header {
+  background-color: var(--color-secundario);
+  color: white;
+  border-bottom: 2px solid var(--color-primario);
+  position: relative;
+}
+
+.modal-title {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: white;
+}
+
+.subtitulo-curso {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-acento);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin: 0;
+}
+
+.modal-body img {
+  border: 1px solid #ddd;
+  padding: 4px;
+  background-color: #fff;
+  max-height: 250px;
+  object-fit: cover;
+}
+
+/* Resumen */
+#resumen {
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* Footer */
+footer {
+  background-color: var(--color-fondo);
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+  color: var(--color-texto);
+  border-top: 2px solid var(--color-primario);
+}
+
+footer img {
+  height: 40px;
+  margin-bottom: 8px;
+}
+
+/* ==========================
+   Impresión A4
+   ========================== */
+@media print {
+  nav,
+  .btn {
+    display: none !important;
+  }
+
+  body {
+    font-size: 11pt;
+    background: white !important;
+    color: black !important;
+  }
+
+  h1,
+  h2,
+  h3 {
+    color: black !important;
+  }
+
+  #inicio {
+    background: none !important;
+    color: black !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+
+  footer {
+    display: block;
+    text-align: center;
+    font-size: 10pt;
+    border-top: 1px solid #000;
+    margin-top: 20px;
+  }
+
+  @page {
+    size: A4;
+    margin: 20mm;
+  }
+}

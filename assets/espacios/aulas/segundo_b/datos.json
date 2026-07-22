@@ -1,0 +1,10 @@
+{
+  "curso": "2do B",
+  "ciclo": "Primer ciclo primaria",
+  "ubicacion": "Segundo nivel, bloque B",
+  "descripcion": "El aula no requiere intervención urgente. Solo la pared ubicada junto a las ventanas del lado izquierdo presenta faltas menores de pintura que deben ser cubiertas para mantener la estética general del espacio.",
+  "necesidades": ["Retoque de pintura en pared lateral izquierda"],
+  "prioridad": "Baja",
+  "fechaEvaluacion": "Julio 2026",
+  "imagenes": ["imagen_01.jpg"]
+}
